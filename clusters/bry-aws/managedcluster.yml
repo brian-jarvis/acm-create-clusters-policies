@@ -4,7 +4,7 @@ metadata:
   name: cluster-name  ## needs to be present, but does not matter
   labels:
     env: dev
-    cluster-upgrade.bry-tam.io/automated: false
+    cluster-upgrade.bry-tam.io/automated: true
     inframachines: enabled
   annotations:
     cluster-upgrade.bry-tam.io/desired-version: 4.22.21

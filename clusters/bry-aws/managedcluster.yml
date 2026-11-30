@@ -12,7 +12,6 @@ metadata:
     cluster-upgrade.bry-tam.io/channel: eus-4.22
     cluster-upgrade.bry-tam.io/window-start: 2026-11-29T00:00:00+01:00
     cluster-upgrade.bry-tam.io/window-end: 2026-12-02T00:00:00+01:00
-    cluster-upgrade.bry-tam.io/allow-not-recommended: true
     cluster-upgrade.bry-tam.io/force-two-stage: false
     cluster-upgrade.bry-tam.io/node-pools: 'worker, infra'
     cluster-upgrade.bry-tam.io/wave: 2

@@ -7,8 +7,7 @@ metadata:
     cluster-upgrade.bry-tam.io/automated: true
     inframachines: enabled
   annotations:
-    cluster-upgrade.bry-tam.io/desired-version: 4.22.21
-    cluster-upgrade.bry-tam.io/intermediate-version: 4.21.41
+    cluster-upgrade.bry-tam.io/desired-version: 4.22.22
     cluster-upgrade.bry-tam.io/channel: eus-4.22
     cluster-upgrade.bry-tam.io/window-start: 2026-11-29T00:00:00+01:00
     cluster-upgrade.bry-tam.io/window-end: 2026-12-02T00:00:00+01:00

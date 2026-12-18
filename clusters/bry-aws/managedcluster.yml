@@ -9,8 +9,8 @@ metadata:
   annotations:
     cluster-upgrade.bry-tam.io/desired-version: "4.20.30"
     cluster-upgrade.bry-tam.io/channel: "stable-4.20"
-    cluster-upgrade.bry-tam.io/window-start: "2027-01-10T00:00:00+01:00"
-    cluster-upgrade.bry-tam.io/window-end: "2027-01-31T00:00:00+01:00"
+    cluster-upgrade.bry-tam.io/window-start: "2026-12-08T00:00:00+01:00"
+    cluster-upgrade.bry-tam.io/window-end: "2026-12-12T00:00:00+01:00"
     cluster-upgrade.bry-tam.io/hold: "false"
     cluster-upgrade.bry-tam.io/force-upgrade: "false"
     cluster-upgrade.bry-tam.io/force-two-stage: "true"

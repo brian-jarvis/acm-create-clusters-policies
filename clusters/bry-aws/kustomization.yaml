@@ -26,7 +26,7 @@ configMapGenerator:
     - region=ap-southeast-1
     - clusterSet=dev-clusters
     - imageSetRefName=quay.io/openshift-release-dev/ocp-release:4.20.27-x86_64
-    - autoScaleMaxWorkerNodes=5
+    - autoScaleMaxWorkerNodes=9
 
 
 ## patch the managed cluster to define cluster specific lables

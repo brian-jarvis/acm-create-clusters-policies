@@ -4,19 +4,20 @@ metadata:
   name: cluster-name  ## needs to be present, but does not matter
   labels:
     env: dev
-    cluster-upgrade.bry-tam.io/automated: true
+    cluster-upgrade.bry-tam.io/automated: "true"
     inframachines: enabled
   annotations:
-    cluster-upgrade.bry-tam.io/desired-version: "4.20.10"
+    cluster-upgrade.bry-tam.io/desired-version: "4.20.27"
     cluster-upgrade.bry-tam.io/channel: "stable-4.20"
     cluster-upgrade.bry-tam.io/window-start: "2026-12-18T00:00:00+01:00"
-    cluster-upgrade.bry-tam.io/window-end: "2026-12-10T00:00:00+01:00"
-    cluster-upgrade.bry-tam.io/hold: "false"
+    cluster-upgrade.bry-tam.io/window-end: "2027-01-31T00:00:00+01:00"
+    cluster-upgrade.bry-tam.io/windw-end: "2027-01-31T00:00:00+01:00"
+    cluster-upgrade.bry-tam.io/hold: "true"
     cluster-upgrade.bry-tam.io/force-upgrade: "false"
     cluster-upgrade.bry-tam.io/force-two-stage: "true"
-    cluster-upgrade.bry-tam.io/node-pools: "worker, master"
+    cluster-upgrade.bry-tam.io/node-pools: ""
     cluster-upgrade.bry-tam.io/monitor-timeout: "180"
     cluster-upgrade.bry-tam.io/upstream: ""
     cluster-upgrade.bry-tam.io/acknowledge-version-gates: ""
     cluster-upgrade.bry-tam.io/wave: "20"
-    cluster-upgrade.bry-tam.io/wave-group: 'zt"est'
+    cluster-upgrade.bry-tam.io/wave-group: "ztest"

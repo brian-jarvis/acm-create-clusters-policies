@@ -4,11 +4,11 @@ metadata:
   name: cluster-name  ## needs to be present, but does not matter
   labels:
     env: dev
-    cluster-upgrade.bry-tam.io/automated: "false"
+    cluster-upgrade.bry-tam.io/automated: "true"
     inframachines: enabled
   annotations:
-    cluster-upgrade.bry-tam.io/desired-version: "4.20.51"
-    cluster-upgrade.bry-tam.io/channel: "fast-4.20"
+    cluster-upgrade.bry-tam.io/desired-version: "4.21.47"
+    cluster-upgrade.bry-tam.io/channel: "fast-4.21"
     cluster-upgrade.bry-tam.io/window-start: "2026-12-01T00:00:00+01:00"
     cluster-upgrade.bry-tam.io/window-end: "2027-01-31T00:00:00+01:00"
     cluster-upgrade.bry-tam.io/hold: "false"

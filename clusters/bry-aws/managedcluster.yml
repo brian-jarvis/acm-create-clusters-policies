@@ -4,13 +4,13 @@ metadata:
   name: cluster-name  ## needs to be present, but does not matter
   labels:
     env: dev
-    cluster-upgrade.bry-tam.io/automated: "false"
+    cluster-upgrade.bry-tam.io/automated: "true"
     inframachines: enabled
     openshift-builds: enabled
     tekton: enabled
   annotations:
     cluster-upgrade.bry-tam.io/desired-version: "4.22.24"
-    cluster-upgrade.bry-tam.io/desired-version: "4.21.44"
+    cluster-upgrade.bry-tam.io/intermediate-version: ""
     cluster-upgrade.bry-tam.io/channel: "eus-4.22"
     cluster-upgrade.bry-tam.io/window-start: "2026-12-01T00:00:00+01:00"
     cluster-upgrade.bry-tam.io/window-end: "2027-01-31T00:00:00+01:00"

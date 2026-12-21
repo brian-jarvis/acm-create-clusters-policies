@@ -6,6 +6,8 @@ metadata:
     env: dev
     cluster-upgrade.bry-tam.io/automated: "false"
     inframachines: enabled
+    openshift-builds: enabled
+    tekton: enabled
   annotations:
     cluster-upgrade.bry-tam.io/desired-version: "4.20.46"
     cluster-upgrade.bry-tam.io/channel: "stable-4.20"
